@@ -1,0 +1,70 @@
+:root {
+  --primary: #0d6efd;
+  --secondary: #f8f9ff;
+  --dark: #0b2545;
+}
+
+body {
+  background: linear-gradient(135deg, rgba(13, 110, 253, 0.1), rgba(11, 37, 69, 0.05));
+  min-height: 100vh;
+  color: var(--dark);
+}
+
+.header-brand {
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--primary);
+}
+
+.status-indicator {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 0.4rem;
+}
+
+.card-product {
+  background: #ffffff;
+  border: 1px solid rgba(13, 110, 253, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(13, 110, 253, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-product:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 48px rgba(13, 110, 253, 0.12);
+}
+
+.card-product img {
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 160px;
+}
+
+.progress-container {
+  background-color: #e9f2ff;
+  border-radius: 12px;
+  padding: 0.75rem;
+}
+
+.section-title {
+  font-weight: 600;
+  color: var(--dark);
+}
+
+textarea.form-control {
+  min-height: 120px;
+}
+
+.badge-status {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .card-product img {
+    max-height: 120px;
+  }
+}
